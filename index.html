@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Sharanabasu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+  <div class="portfolio-Container">
+    <ul class="nav-bar">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="left-container" id="home">
+      <div class="icons">
+        <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://twitter.com/" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+        <a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://github.com/" target="_blank"><i class="fa-brands fa-github"></i></a>
+      </div>
+
+      <div class="content">
+        <p class="intro">Hi! I am <span>Sharanabasu</span></p>
+        <h1>Web Developer</h1>
+        <p class="detail">A passionate web developer who enjoys building interactive and responsive websites using the latest web technologies.</p>
+        <div class="btn-container">
+          <button>Hire Me</button>
+          <a href="sharanabasu_resume.pdf" download="sharanabasu_resume.pdf">
+            <button>Download Resume</button>
+          </a>
+        </div>  
+      </div>  
+    </div>
+
+    <div class="right-container"></div>
+
+    <div class="design">
+      <div class="circle"></div>
+      <div class="circle"></div>
+    </div>
+  </div>
+
+  
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p><strong>Name:</strong> Sharanabasu Malasidda Police Patil</p>
+    <p><strong>Profession:</strong> Web Developer</p>
+    <p><strong>Skills:</strong> HTML, CSS, JavaScript, Python, C, LaTeX, Excel</p>
+    <p>I am a dedicated and creative web developer with a strong passion for crafting modern, responsive, and user-friendly websites that solve real-world problems efficiently.</p>
+  </section>
+
+  <section id="services" class="section">
+    <h2>Services</h2>
+    <div class="service-container">
+      <div class="service-card">
+        <h3>Web Design & Development</h3>
+        <p>Designing and developing responsive, modern websites for personal and business needs.</p>
+      </div>
+      <div class="service-card">
+        <h3>Responsive UI/UX Design</h3>
+        <p>Creating seamless user experiences with visually appealing and functional interfaces.</p>
+      </div>
+      <div class="service-card">
+        <h3>Data Handling & Automation</h3>
+        <p>Automating tasks and managing data efficiently using Python and Excel tools.</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <ul class="project-list">
+      <li><strong>MediAlert –</strong> Smart Medicine Reminder for Elderly Patients.</li>
+      <li><strong>Banking Database Management System –</strong> Simplifies data handling for secure banking operations.</li>
+      <li><strong>AI Court Case Explainer –</strong> Uses AI to analyze and summarize court case details.</li>
+      <li><strong>Object Detection Using AI –</strong> Detects and classifies real-world objects using machine learning models.</li>
+    </ul>
+  </section>
+
+  
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p><strong>Phone:</strong> 9108843309</p>
+    <p><strong>Email:</strong> <a href="mailto:sharanabasupolicepatil2005@gmail.com">sharanabasupolicepatil2005@gmail.com</a></p>
+    <p><strong>Address:</strong> Tq Jewargi, Dist Kalaburgi, Yatanoor – 585310</p>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <script>
+    
+    document.querySelectorAll('.nav-bar a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
